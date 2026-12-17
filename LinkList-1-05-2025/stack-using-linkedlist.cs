@@ -41,6 +41,6 @@ public class StackLinkedList
             current = current.next;
         }
         Console.WriteLine();
-    }
+    }// added unneccnafchwr 
 
 }
